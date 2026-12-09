@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="나를 가장 정확하게 이해하는 커리어의 시작. 홀랜드 직업흥미검사, 적성검사, 직업가치관검사를 모바일로 간편하게 경험하는 직업심리검사 앱 커리어패스(CareerPath)." />
+  <title>커리어패스 (CareerPath) | 나를 발견하는 과학적 직업심리검사 앱</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="커리어패스 홈으로 이동">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <rect width="24" height="24" rx="7" fill="url(#brandGrad)" />
+            <path d="M12 5.5L15.8 10.2L12 18.5L8.2 10.2L12 5.5Z" fill="white" fill-opacity="0.95" />
+            <circle cx="12" cy="10.5" r="1.7" fill="#2563EB" />
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#2563EB" />
+                <stop offset="1" stop-color="#4F46E5" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-name">커리어패스</span>
+        <span class="brand-badge">CareerPath</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="주요 메뉴">
+        <a href="#assessments">검사 유형</a>
+        <a href="#features">핵심 기능</a>
+        <a href="#report-preview">리포트 미리보기</a>
+        <a href="#quick-test">미니 체험</a>
+        <a href="#reviews">이용 후기</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-ghost btn-sm open-download-modal">앱 다운로드</button>
+        <a href="#quick-test" class="btn btn-primary btn-sm">무료 체험하기</a>
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobileMenuBtn"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+          aria-label="메뉴 열기"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#assessments">검사 유형</a>
+      <a href="#features">핵심 기능</a>
+      <a href="#report-preview">리포트 미리보기</a>
+      <a href="#quick-test">미니 체험</a>
+      <a href="#reviews">이용 후기</a>
+      <a href="#faq">FAQ</a>
+      <div class="mobile-nav-cta">
+        <button type="button" class="btn btn-outline open-download-modal">앱 다운로드</button>
+        <a href="#quick-test" class="btn btn-primary">무료 체험하기</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="pill-badge">
+            <span class="dot"></span>
+            누적 검사 42만+ · 표준화 심리척도 기반
+          </div>
+          <h1>
+            막연한 진로 고민 끝,<br />
+            <span class="text-gradient">데이터로 찾는</span> 나만의 직업
+          </h1>
+          <p class="hero-subtitle">
+            커리어패스는 심리학 기반 직업흥미·적성·가치관 검사를 모바일로 간편하게 진행하고,
+            나에게 딱 맞는 직무와 커리어 로드맵까지 한눈에 제시하는 직업심리검사 앱입니다.
+          </p>
+
+          <div class="hero-cta-group">
+            <button type="button" class="btn btn-primary btn-lg open-download-modal">
+              앱 무료로 시작하기
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <a href="#quick-test" class="btn btn-outline btn-lg">
+              3문항 미니 검사 체험
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong>4.9 / 5.0</strong>
+              <span>스토어 평균 평점</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <strong>15분</strong>
+              <span>핵심 검사 소요 시간</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <strong>380+ 직무</strong>
+              <span>한국직업사전 연계 데이터</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- App Mockup -->
+        <div class="hero-visual" aria-label="커리어패스 앱 화면 미리보기">
+          <div class="phone-frame">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-screen">
+              <div class="app-topbar">
+                <div>
+                  <span class="app-greeting">김지윤님의 커리어 리포트</span>
+                  <strong class="app-title">종합 직업성향 프로파일</strong>
+                </div>
+                <span class="app-chip">신뢰도 98%</span>
+              </div>
+
+              <div class="app-highlight-card">
+                <div class="highlight-label">대표 흥미 조합</div>
+                <div class="highlight-type">탐구형(I) · 예술형(A)</div>
+                <p class="highlight-desc">복잡한 문제를 논리적으로 분석하고 새로운 아이디어를 시각화하는 환경에서 높은 몰입도를 보입니다.</p>
+              </div>
+
+              <div class="app-bars">
+                <div class="bar-row">
+                  <div class="bar-meta"><span>탐구형 (Investigative)</span><span>92%</span></div>
+                  <div class="bar-track"><div class="bar-fill" style="width: 92%"></div></div>
+                </div>
+                <div class="bar-row">
+                  <div class="bar-meta"><span>예술형 (Artistic)</span><span>84%</span></div>
+                  <div class="bar-track"><div class="bar-fill accent-indigo" style="width: 84%"></div></div>
+                </div>
+                <div class="bar-row">
+                  <div class="bar-meta"><span>진취형 (Enterprising)</span><span>71%</span></div>
+                  <div class="bar-track"><div class="bar-fill accent-emerald" style="width: 71%"></div></div>
+                </div>
+              </div>
+
+              <div class="app-matches">
+                <div class="matches-header">추천 직무 TOP 3</div>
+                <div class="match-item">
+                  <span>UX 리서처 · 프로덕트 디자이너</span>
+                  <span class="match-score">적합도 96%</span>
+                </div>
+                <div class="match-item">
+                  <span>데이터 애널리스트</span>
+                  <span class="match-score">적합도 93%</span>
+                </div>
+                <div class="match-item">
+                  <span>서비스 기획자 (PM)</span>
+                  <span class="match-score">적합도 89%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-card floating-top">
+            <span class="fc-icon" aria-hidden="true">✓</span>
+            <div>
+              <strong>가치관 매칭 완료</strong>
+              <span>자율성 · 성장 가능성 우선</span>
+            </div>
+          </div>
+
+          <div class="floating-card floating-bottom">
+            <span class="fc-badge">PDF</span>
+            <div>
+              <strong>24페이지 심층 리포트</strong>
+              <span>면접 강점 키워드 포함</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust / Target Audience Strip -->
+    <section class="audience-strip">
+      <div class="container audience-grid">
+        <div class="audience-item">
+          <span class="audience-tag">대학생 · 취준생</span>
+          <p>전공과 적성 사이에서 첫 커리어 방향을 명확히 정하고 싶을 때</p>
+        </div>
+        <div class="audience-item">
+          <span class="audience-tag">직장인 · 이직 준비</span>
+          <p>지금 일이 맞지 않는 이유를 분석하고 직무 전환 가능성을 점검할 때</p>
+        </div>
+        <div class="audience-item">
+          <span class="audience-tag">진로 상담 · 대학 센터</span>
+          <p>객관적인 심리검사 지표로 내담자 맞춤형 진로 코칭을 진행할 때</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Assessments Section -->
+    <section class="section" id="assessments">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">4 CORE ASSESSMENTS</span>
+          <h2>단순 MBTI가 아닌,<br />검증된 4가지 직업심리검사</h2>
+          <p>직업심리학 이론과 한국인 표준화 규준 데이터를 바탕으로 입체적인 커리어 프로파일을 도출합니다.</p>
+        </div>
+
+        <div class="cards-grid-4">
+          <article class="assessment-card">
+            <div class="card-icon blue">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 3" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="card-meta">소요시간 7분 · RIASEC 모델</div>
+            <h3>직업흥미검사</h3>
+            <p>현실형·탐구형·예술형·사회형·진취형·관습형 6가지 흥미 코드를 측정해 자연스럽게 몰입할 수 있는 직무군을 찾습니다.</p>
+            <ul class="card-list">
+              <li>6각 레이더 흥미 프로파일</li>
+              <li>세부 흥미 코드 조합 해석</li>
+              <li>비선호 환경 및 스트레스 요인 분석</li>
+            </ul>
+          </article>
+
+          <article class="assessment-card">
+            <div class="card-icon indigo">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="card-meta">소요시간 10분 · 8대 역량</div>
+            <h3>직업적성검사</h3>
+            <p>언어논리, 수리추리, 공간지각, 창의발상, 대인소통 등 직무 수행에 필요한 핵심 잠재 역량을 객관적으로 진단합니다.</p>
+            <ul class="card-list">
+              <li>상위 20% 강점 역량 추출</li>
+              <li>직무별 요구 역량 갭(Gap) 분석</li>
+              <li>보완 학습 및 자격증 추천</li>
+            </ul>
+          </article>
+
+          <article class="assessment-card">
+            <div class="card-icon emerald">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </div>
+            <div class="card-meta">소요시간 5분 · 12개 가치 요인</div>
+            <h3>직업가치관검사</h3>
+            <p>보상, 자율성, 워라밸, 사회적 기여, 안정성, 성취감 중 내가 직장에서 절대 포기할 수 없는 기준을 우선순위화합니다.</p>
+            <ul class="card-list">
+              <li>핵심 직업가치관 TOP 3</li>
+              <li>선호 조직문화(스타트업/대기업 등)</li>
+              <li>이직·퇴사 유발 요인 사전 진단</li>
+            </ul>
+          </article>
+
+          <article class="assessment-card">
+            <div class="card-icon amber">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="card-meta">소요시간 6분 · 협업 &amp; 회복탄력성</div>
+            <h3>업무성향·번아웃 검사</h3>
+            <p>팀 내 협업 스타일, 의사결정 방식, 업무 압박 상황에서의 스트레스 반응과 회복 탄력성을 종합적으로 진단합니다.</p>
+            <ul class="card-list">
+              <li>협업 커뮤니케이션 유형</li>
+              <li>번아웃 위험도 조기 경보</li>
+              <li>맞춤형 업무 루틴 가이드</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section section-tinted" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">WHY CAREERPATH</span>
+          <h2>검사에서 끝나지 않고,<br />실행 가능한 커리어 전략까지</h2>
+          <p>결과지를 읽고 끝나는 기존 검사와 달리, 취업·이직·자기소개서에 바로 쓸 수 있는 인사이트를 제공합니다.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <span class="feature-num">01</span>
+            <h3>모바일 최적화 직관적 UX</h3>
+            <p>딱딱한 설문지 대신 카드 스와이프와 상황 시뮬레이션 문항으로 출퇴근길 15분 만에 지루함 없이 완료할 수 있습니다.</p>
+          </div>
+          <div class="feature-card">
+            <span class="feature-num">02</span>
+            <h3>고용·직업DB 연동 정밀 매칭</h3>
+            <p>국내 380여 개 직무의 요구 역량, 평균 연봉대, 미래 전망 데이터를 검사 결과와 교차 분석해 추천 순위를 산출합니다.</p>
+          </div>
+          <div class="feature-card">
+            <span class="feature-num">03</span>
+            <h3>자소서·면접 강점 문장 생성</h3>
+            <p>내 적성과 가치관 데이터를 기반으로 자기소개서 핵심 역량 키워드와 면접 예상 질문 답변 포인트를 제안합니다.</p>
+          </div>
+          <div class="feature-card">
+            <span class="feature-num">04</span>
+            <h3>분기별 커리어 성장 트래킹</h3>
+            <p>경험이 쌓이면서 변하는 흥미와 가치관을 6개월 단위로 재측정해 커리어 방향이 잘 맞아가고 있는지 비교할 수 있습니다.</p>
+          </div>
+          <div class="feature-card">
+            <span class="feature-num">05</span>
+            <h3>전문 상담사 1:1 해석 연계</h3>
+            <p>결과가 애매하거나 깊은 고민이 필요할 때는 앱 내 리포트를 국가공인 직업상담사에게 바로 공유해 화상 상담을 받을 수 있습니다.</p>
+          </div>
+          <div class="feature-card">
+            <span class="feature-num">06</span>
+            <h3>엄격한 심리데이터 보안</h3>
+            <p>모든 검사 응답과 개인 리포트는 암호화 저장되며, 원할 때 언제든 PDF로 다운로드하거나 데이터를 영구 삭제할 수 있습니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Report Preview Section -->
+    <section class="section" id="report-preview">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">REPORT PREVIEW</span>
+          <h2>앱에서 받게 될<br />맞춤형 리포트를 미리 살펴보세요</h2>
+        </div>
+
+        <div class="preview-shell">
+          <div class="preview-tabs" role="tablist" aria-label="리포트 영역 선택">
+            <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="holland">
+              흥미·적성 프로파일
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="matching">
+              추천 직무 매칭
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="roadmap">
+              6개월 성장 로드맵
+            </button>
+          </div>
+
+          <div class="preview-panels">
+            <!-- Panel 1 -->
+            <div class="tab-panel active" id="panel-holland" role="tabpanel">
+              <div class="panel-split">
+                <div class="panel-info">
+                  <span class="panel-tag">RIASEC + 8대 역량 통합 분석</span>
+                  <h3>당신은 '전략적 크리에이터' 유형입니다</h3>
+                  <p>탐구형(I)의 논리적 문제 해결력과 예술형(A)의 새로운 표현력이 결합된 타입입니다. 정형화된 반복 업무보다 가설을 세우고 새로운 결과물을 만들어내는 직무에서 강점을 발휘합니다.</p>
+                  <div class="keyword-chips">
+                    <span>#문제구조화</span>
+                    <span>#사용자공감</span>
+                    <span>#자율적몰입</span>
+                    <span>#데이터기반기획</span>
+                  </div>
+                </div>
+                <div class="panel-visual-card">
+                  <div class="stat-bar-group">
+                    <div class="stat-bar-item">
+                      <div class="stat-label"><span>문제 분석력</span><strong>94점</strong></div>
+                      <div class="stat-track"><div class="stat-fill" style="width:94%"></div></div>
+                    </div>
+                    <div class="stat-bar-item">
+                      <div class="stat-label"><span>창의적 대안 도출</span><strong>88점</strong></div>
+                      <div class="stat-track"><div class="stat-fill indigo" style="width:88%"></div></div>
+                    </div>
+                    <div class="stat-bar-item">
+                      <div class="stat-label"><span>대인 설득·협업</span><strong>76점</strong></div>
+                      <div class="stat-track"><div class="stat-fill emerald" style="width:76%"></div></div>
+                    </div>
+                    <div class="stat-bar-item">
+                      <div class="stat-label"><span>안정적 루틴 선호</span><strong>42점</strong></div>
+                      <div class="stat-track"><div class="stat-fill slate" style="width:42%"></div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 2 -->
+            <div class="tab-panel" id="panel-matching" role="tabpanel" hidden>
+              <div class="panel-split">
+                <div class="panel-info">
+                  <span class="panel-tag">직무·조직문화 적합도</span>
+                  <h3>흥미와 가치관이 모두 일치하는 직무 TOP 3</h3>
+                  <p>단순히 잘하는 일뿐만 아니라 내가 중요하게 여기는 '자율성'과 '성장 가능성' 가치관까지 반영해 장기 만족도가 높은 직무를 선별합니다.</p>
+                  <div class="keyword-chips">
+                    <span>#IT서비스기획</span>
+                    <span>#데이터기반마케팅</span>
+                    <span>#UX리서치</span>
+                  </div>
+                </div>
+                <div class="panel-visual-card">
+                  <div class="job-match-list">
+                    <div class="job-match-row">
+                      <div>
+                        <strong>프로덕트 매니저 (PM)</strong>
+                        <small>흥미 일치 95% · 가치관 일치 93%</small>
+                      </div>
+                      <span class="badge-score">94%</span>
+                    </div>
+                    <div class="job-match-row">
+                      <div>
+                        <strong>UX 리서처 / 서비스 전략가</strong>
+                        <small>흥미 일치 96% · 가치관 일치 89%</small>
+                      </div>
+                      <span class="badge-score">92%</span>
+                    </div>
+                    <div class="job-match-row">
+                      <div>
+                        <strong>그로스 데이터 애널리스트</strong>
+                        <small>흥미 일치 91% · 가치관 일치 87%</small>
+                      </div>
+                      <span class="badge-score">89%</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 3 -->
+            <div class="tab-panel" id="panel-roadmap" role="tabpanel" hidden>
+              <div class="panel-split">
+                <div class="panel-info">
+                  <span class="panel-tag">맞춤형 실행 플랜</span>
+                  <h3>목표 직무 진입을 위한 6개월 액션 로드맵</h3>
+                  <p>현재 역량과 목표 직무 사이의 갭을 분석해, 지금 당장 시작할 수 있는 포트폴리오 과제와 추천 학습 경로를 단계별로 제시합니다.</p>
+                  <div class="keyword-chips">
+                    <span>#역량갭보완</span>
+                    <span>#포트폴리오가이드</span>
+                    <span>#면접키워드</span>
+                  </div>
+                </div>
+                <div class="panel-visual-card">
+                  <ol class="roadmap-steps">
+                    <li>
+                      <span class="step-period">1~2개월차</span>
+                      <div>
+                        <strong>핵심 직무 이해 &amp; 기초 역량 다지기</strong>
+                        <p>SQL 데이터 추출 기초 및 사용자 인터뷰 설계 실습</p>
+                      </div>
+                    </li>
+                    <li>
+                      <span class="step-period">3~4개월차</span>
+                      <div>
+                        <strong>실전 사이드 프로젝트 &amp; 문제 해결 기록</strong>
+                        <p>지표 개선 가설 수립부터 프로토타입 검증까지 1건 완주</p>
+                      </div>
+                    </li>
+                    <li>
+                      <span class="step-period">5~6개월차</span>
+                      <div>
+                        <strong>심리검사 기반 자소서·면접 스토리 완성</strong>
+                        <p>강점 키워드를 경험 사례와 연결해 직무 적합성 어필</p>
+                      </div>
+                    </li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Quick Assessment Preview -->
+    <section class="section section-dark" id="quick-test">
+      <div class="container">
+        <div class="quick-test-box">
+          <div class="quick-test-intro">
+            <span class="section-kicker light">30-SECOND MINI PREVIEW</span>
+            <h2>지금 바로 3문항으로<br />나의 직업 성향을 미리 확인해보세요</h2>
+            <p>실제 커리어패스 앱의 간소화 체험 버전입니다. 3개의 질문에 답하면 대표 커리어 성향과 추천 직무 방향을 바로 보여드립니다.</p>
+            <div class="quiz-progress-wrap">
+              <div class="quiz-progress-text">
+                진행도 <strong id="quizStepLabel">1 / 3</strong>
+              </div>
+              <div class="quiz-progress-bar">
+                <div class="quiz-progress-fill" id="quizProgressFill" style="width: 33.3%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="quiz-card" id="quizContainer">
+            <!-- Rendered by script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">USER STORIES</span>
+          <h2>먼저 경험한 사용자들의<br />진로 변화 이야기</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars" aria-label="별점 5점">★★★★★</div>
+            <p class="review-quote">“전공 때문에 무조건 개발자만 준비하다가 계속 지쳤는데, 검사 결과에서 ‘탐구+진취’ 성향과 대인 설득 역량이 높게 나왔어요. 지금은 IT 서비스 PM으로 취업해 훨씬 즐겁게 일하고 있습니다.”</p>
+            <div class="review-author">
+              <div class="avatar">박</div>
+              <div>
+                <strong>박서준 · 26세</strong>
+                <span>IT 스타트업 프로덕트 매니저</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="별점 5점">★★★★★</div>
+            <p class="review-quote">“이직을 고민하면서 내가 연봉보다 ‘업무 자율성’과 ‘성장 체감’을 훨씬 중요하게 여긴다는 걸 가치관 검사로 처음 명확히 알았어요. 회사 선택 기준이 완전히 달라졌습니다.”</p>
+            <div class="review-author">
+              <div class="avatar indigo">이</div>
+              <div>
+                <strong>이하은 · 31세</strong>
+                <span>브랜드 마케터 (이직 성공)</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="별점 5점">★★★★★</div>
+            <p class="review-quote">“대학 진로상담센터에서 학생들에게 추천하고 있습니다. 기존 지필 검사보다 학생들의 참여율이 높고, 리포트가 직관적이라 1:1 상담의 깊이가 훨씬 깊어졌습니다.”</p>
+            <div class="review-author">
+              <div class="avatar emerald">정</div>
+              <div>
+                <strong>정민호 · 전문 직업상담사</strong>
+                <span>대학교 대학일자리플러스센터</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-tinted" id="faq">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="section-kicker">FAQ</span>
+          <h2>자주 묻는 질문</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>무료로 어디까지 이용할 수 있나요?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>직업흥미검사(RIASEC)와 핵심 가치관 요약 리포트, 추천 직무 TOP 3는 회원가입 후 무료로 이용하실 수 있습니다. 8대 역량 적성검사 및 24페이지 심층 PDF 리포트는 프리미엄 패스 또는 단건 이용권으로 제공됩니다.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>시중의 성격유형검사(MBTI 등)와 무엇이 다른가요?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>성격유형검사가 일상적인 성향을 보여준다면, 커리어패스는 실제 직무 수행과 직업 만족도에 직결되는 ‘흥미·인지적성·직업가치관·번아웃 요인’을 한국인 표준화 규준과 국내 직무 데이터에 맞춰 정량적으로 분석합니다.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>전체 검사를 모두 완료하는 데 시간이 얼마나 걸리나요?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>각 검사는 5~10분 내외로 구성되어 있으며, 중간 저장이 자동 지원됩니다. 원하는 검사만 먼저 진행하거나 4가지 통합 패키지를 약 25분 안에 완료할 수 있습니다.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>대학이나 기업 HR에서도 단체 도입이 가능한가요?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>네, 가능합니다. 대학교 진로취업센터, 고등학교 진로진학부, 기업 직무 배치 및 온보딩 프로그램용 단체 코드 발급과 관리자 대시보드를 지원하고 있습니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="section cta-banner">
+      <div class="container cta-inner">
+        <div>
+          <h2>내일의 커리어, 오늘의 자기 이해에서 시작됩니다</h2>
+          <p>지금 커리어패스 앱을 설치하고 첫 번째 직업흥미검사를 무료로 받아보세요.</p>
+        </div>
+        <div class="cta-buttons">
+          <button type="button" class="btn btn-white btn-lg open-download-modal">앱 다운로드 안내</button>
+          <a href="#quick-test" class="btn btn-outline-white btn-lg">미니 검사 다시하기</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-name">커리어패스</span>
+          <span class="brand-badge">CareerPath</span>
+        </div>
+        <p>과학적인 직업심리검사와 데이터 기반 직무 매칭으로 모든 사람이 자신만의 일의 의미를 찾도록 돕습니다.</p>
+      </div>
+      <div class="footer-links">
+        <h4>서비스</h4>
+        <a href="#assessments">직업심리검사 소개</a>
+        <a href="#features">주요 기능</a>
+        <a href="#report-preview">리포트 샘플</a>
+        <a href="#quick-test">미니 검사 체험</a>
+      </div>
+      <div class="footer-links">
+        <h4>안내 및 문의</h4>
+        <a href="#faq">자주 묻는 질문</a>
+        <a href="mailto:hello@careerpath.kr">hello@careerpath.kr</a>
+        <span>기관·대학 도입 문의: partner@careerpath.kr</span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 CareerPath Lab. All rights reserved.</span>
+      <span>개인정보처리방침 · 이용약관</span>
+    </div>
+  </footer>
+
+  <!-- App Download / Pre-registration Modal -->
+  <div class="modal-backdrop" id="downloadModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="닫기">×</button>
+      <span class="section-kicker">GET CAREERPATH APP</span>
+      <h3 id="modalTitle">커리어패스 앱 시작하기</h3>
+      <p>iOS · Android 모바일 앱 또는 웹 링크를 통해 바로 검사를 시작하실 수 있습니다.</p>
+
+      <div class="store-buttons">
+        <button type="button" class="store-btn" data-store="App Store (iOS)">
+          <strong>App Store</strong>
+          <span>iPhone / iPad 다운로드</span>
+        </button>
+        <button type="button" class="store-btn" data-store="Google Play (Android)">
+          <strong>Google Play</strong>
+          <span>Android 스마트폰 다운로드</span>
+        </button>
+      </div>
+
+      <div class="modal-divider"><span>또는 이메일로 무료 검사 링크 받기</span></div>
+
+      <form id="notifyForm" class="notify-form">
+        <label for="userEmail" class="sr-only">이메일 주소</label>
+        <input type="email" id="userEmail" placeholder="이메일 주소를 입력하세요 (예: name@email.com)" required />
+        <button type="submit" class="btn btn-primary">링크 받기</button>
+      </form>
+      <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
