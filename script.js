@@ -1,3 +1,84 @@
+// Theme Toggle (Light / Dark Mode)
+const THEME_STORAGE_KEY = "careerpath-theme";
+const themeToggleBtn = document.getElementById("themeToggleBtn");
+const themeColorMeta = document.getElementById("themeColorMeta");
+const systemDarkQuery = window.matchMedia
+  ? window.matchMedia("(prefers-color-scheme: dark)")
+  : null;
+
+function getInitialTheme() {
+  const attrTheme = document.documentElement.getAttribute("data-theme");
+  if (attrTheme === "dark" || attrTheme === "light") {
+    return attrTheme;
+  }
+  try {
+    const saved = localStorage.getItem(THEME_STORAGE_KEY);
+    if (saved === "dark" || saved === "light") {
+      return saved;
+    }
+  } catch {
+    // Ignore storage access errors
+  }
+  return systemDarkQuery && systemDarkQuery.matches ? "dark" : "light";
+}
+
+function applyTheme(theme, persist = false) {
+  const isDark = theme === "dark";
+  document.documentElement.setAttribute("data-theme", theme);
+  document.documentElement.style.colorScheme = theme;
+
+  if (themeColorMeta) {
+    themeColorMeta.setAttribute("content", isDark ? "#0b1120" : "#f8f9fc");
+  }
+
+  if (themeToggleBtn) {
+    themeToggleBtn.setAttribute("aria-pressed", String(isDark));
+    themeToggleBtn.setAttribute(
+      "aria-label",
+      isDark ? "화이트 모드로 전환" : "다크 모드로 전환"
+    );
+    themeToggleBtn.setAttribute(
+      "title",
+      isDark ? "현재 다크 모드 · 클릭하여 화이트 모드로 전환" : "현재 화이트 모드 · 클릭하여 다크 모드로 전환"
+    );
+  }
+
+  if (persist) {
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, theme);
+    } catch {
+      // Ignore storage access errors
+    }
+  }
+}
+
+applyTheme(getInitialTheme(), false);
+
+if (themeToggleBtn) {
+  themeToggleBtn.addEventListener("click", () => {
+    const currentTheme = document.documentElement.getAttribute("data-theme");
+    const nextTheme = currentTheme === "dark" ? "light" : "dark";
+    applyTheme(nextTheme, true);
+  });
+}
+
+if (systemDarkQuery) {
+  const handleSystemThemeChange = (event) => {
+    try {
+      if (localStorage.getItem(THEME_STORAGE_KEY)) return;
+    } catch {
+      // Ignore storage access errors
+    }
+    applyTheme(event.matches ? "dark" : "light", false);
+  };
+
+  if (typeof systemDarkQuery.addEventListener === "function") {
+    systemDarkQuery.addEventListener("change", handleSystemThemeChange);
+  } else if (typeof systemDarkQuery.addListener === "function") {
+    systemDarkQuery.addListener(handleSystemThemeChange);
+  }
+}
+
 // Mobile Navigation
 const mobileMenuBtn = document.getElementById("mobileMenuBtn");
 const mobileNav = document.getElementById("mobileNav");
@@ -229,7 +310,7 @@ function renderQuiz() {
     quizContainer.innerHTML = `
       <span class="quiz-result-badge">${result.badge}</span>
       <h3 class="quiz-question-title">${result.title}</h3>
-      <p style="color: #526075; font-size: 0.94rem; word-break: keep-all;">${result.desc}</p>
+      <p class="quiz-result-desc">${result.desc}</p>
       <div class="quiz-result-jobs">
         <strong>추천 직무 방향</strong>
         <span>${result.jobs}</span>
