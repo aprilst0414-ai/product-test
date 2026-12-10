@@ -257,3 +257,48 @@ function renderQuiz() {
 }
 
 renderQuiz();
+
+// Formspree Contact Form
+const contactForm = document.getElementById("contactForm");
+const contactSubmitBtn = document.getElementById("contactSubmitBtn");
+const contactFeedback = document.getElementById("contactFeedback");
+
+if (contactForm && contactSubmitBtn && contactFeedback) {
+  contactForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    contactFeedback.textContent = "";
+    contactFeedback.classList.remove("is-error");
+    contactSubmitBtn.disabled = true;
+    contactSubmitBtn.textContent = "전송 중...";
+
+    try {
+      const response = await fetch(contactForm.action, {
+        method: contactForm.method,
+        body: new FormData(contactForm),
+        headers: {
+          Accept: "application/json"
+        }
+      });
+
+      if (response.ok) {
+        contactFeedback.textContent = "문의가 정상적으로 접수되었습니다. 빠르게 확인 후 답변드리겠습니다.";
+        contactForm.reset();
+      } else {
+        const data = await response.json().catch(() => null);
+        const errorMsg =
+          data && Array.isArray(data.errors) && data.errors.length > 0
+            ? data.errors.map((err) => err.message).join(", ")
+            : "전송 중 문제가 발생했습니다. 입력 내용을 확인한 뒤 다시 시도해 주세요.";
+        contactFeedback.textContent = errorMsg;
+        contactFeedback.classList.add("is-error");
+      }
+    } catch {
+      contactFeedback.textContent = "네트워크 오류가 발생했습니다. 잠시 후 다시 시도해 주세요.";
+      contactFeedback.classList.add("is-error");
+    } finally {
+      contactSubmitBtn.disabled = false;
+      contactSubmitBtn.textContent = "문의 보내기";
+    }
+  });
+}
