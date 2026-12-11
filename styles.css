@@ -1749,3 +1749,16 @@ button {
     grid-template-columns: 1fr;
   }
 }
+
+/* Comments (Disqus) */
+.comments-container {
+  max-width: 860px;
+}
+
+.comments-card {
+  background: #ffffff;
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+}
